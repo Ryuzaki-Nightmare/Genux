@@ -37,13 +37,12 @@ void kernel_main(EFI_GOP_INFORMATION *Gop,GENUX_TIME time,BootInfo Info) {
     init_console(Gop);
     init_pmm(Info);
     init_vmm();
-    kprintf("Hello");
     load_GDT();
     load_IDT();
     IDTs();
     geral_pic();
     asm("sti");
-        while (1) {
+    while (1) {
         asm volatile("hlt");
         asm("cli");
 

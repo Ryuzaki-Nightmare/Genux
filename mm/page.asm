@@ -55,22 +55,17 @@ paging:
 
     mov rdi,0x8000
     xor rax,rax
-    mov rcx,2048
+    mov rcx,2048 ; initial "alloc" is 16kb
     cld 
     rep stosq
     
-    mov dword [rdi], 0x8003 ; pml4
+    ;mov dword [rdi], 0x8003 ; pml4
     mov [pml4],rdi
 
     mov ecx, 0xC0000080
     rdmsr
     or eax, Mode_enable 
     wrmsr
-
-    mov rax,cr4
-    or rax, PGE
-    mov cr4,rax
-    
     
     mov rax,cr0
     or rax,PE
