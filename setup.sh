@@ -38,7 +38,6 @@ if ! command -v fasm >/dev/null; then
     fi
 fi
 
-# ---------- 4. Mostra o que foi instalado ----------
 echo
 echo "Installed:"
 gcc --version | head -n1
