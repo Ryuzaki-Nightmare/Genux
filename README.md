@@ -28,6 +28,15 @@ Genux/
 └── mm/
      └── memory management
 ```
+## Requeriments
+```text
+Fasm (Flat Assembler)
+Gnu-Efi
+Gcc
+Gnu binutils
+Gnu Make
+Git
+```
 ## Technologies
 ```text
     Assembly X86_64 (Fasm)
@@ -36,15 +45,13 @@ Genux/
     linker.ld
     Makefile
 ```
-### How to use
+## How to use
 ```text
-    sudo apt update
-    sudo apt install -y make fasm qemu-system-x86 gcc binutils
     git clone https://github.com/Ryuzaki-Nightmare/Genux.git 
     cd Genux
     make clean && make run
 ```
-##  Genux symbol
+##  Ascii of Genux
 ```
     ______                     
   / ____/__  ____  __  ___  __
