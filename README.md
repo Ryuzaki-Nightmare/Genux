@@ -36,20 +36,23 @@ Gcc
 Gnu binutils
 Gnu Make
 Git
+Qemu
 ```
 ## Technologies
 ```text
-    Assembly X86_64 (Fasm)
-    C
-    Gnu-Efi
-    linker.ld
-    Makefile
+Assembly X86_64 (Fasm)
+C
+Gnu-Efi
+linker.ld
+Makefile
+Qemu
 ```
 ## How to use
 ```text
-    git clone https://github.com/Ryuzaki-Nightmare/Genux.git 
-    cd Genux
-    make clean && make run
+git clone https://github.com/Ryuzaki-Nightmare/Genux.git 
+cd Genux
+sudo bash setup.sh
+make clean && make run
 ```
 ##  Ascii of Genux
 ```
